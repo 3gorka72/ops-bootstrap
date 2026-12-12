@@ -12,7 +12,8 @@ import sys
 
 EVENT = "@RUNNER_DIR@/_work/_temp/_github_workflow/event.json"  # substituted at install; no env override
 REPO = "3gorka72/ops-admin"
-ALLOWED = {".github/workflows/fleet-hourly.yml", ".github/workflows/channel-feed.yml", ".github/workflows/leak-scan.yml"}
+ALLOWED = {".github/workflows/fleet-hourly.yml", ".github/workflows/channel-feed.yml", ".github/workflows/leak-scan.yml",
+           ".github/workflows/collector-sync.yml"}  # OP-0032 collector rollout (owner 2026-12-11)
 EVENTS = {"schedule", "workflow_dispatch"}
 
 

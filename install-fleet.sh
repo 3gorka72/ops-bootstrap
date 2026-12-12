@@ -3,7 +3,7 @@
 #   bash install-fleet.sh <alias>
 # Creates user fleet-<alias> (nologin, no sudo, no docker), the state dir /var/lib/fleet-hourly (0700, that user), and
 # registers a GitHub runner (label fleet-<alias>, --disableupdate) whose directory is root-owned except _work/_diag.
-# Its job gate (hooks/fleet-gate) admits only fleet-hourly.yml on main (schedule or manual dispatch). It never touches
+# Its job gate (hooks/fleet-gate) admits only fleet-hourly.yml, channel-feed.yml, leak-scan.yml and collector-sync.yml on main (schedule or manual dispatch). It never touches
 # the admin runner, the ops-admin wrapper, /etc/ops-admin or sudoers: this runner has no root path at all.
 set -Eeuo pipefail
 die() { echo "ОШИБКА: $*" >&2; exit 1; }
